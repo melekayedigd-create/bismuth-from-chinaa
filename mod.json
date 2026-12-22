@@ -1,0 +1,80 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "myriam.turbodash",
+	"name": "TurboDash",
+	"version": "v2.0.0-alpha.1",
+	"developer": "Myriam",
+	"description": "Higher FPS in heavy levels: draws decoration straight from the GPU. Made for Android 64-bit.",
+	"tags": [
+		"performance",
+		"utility"
+	],
+	"settings": {
+		"gpu-objects": {
+			"type": "bool",
+			"name": "GPU objects (experimental)",
+			"description": "Keeps decoration that never moves in GPU memory, so the game no longer handles it. Turn this off if a level looks wrong. Applies the next time you open a level.",
+			"default": true
+		},
+		"preset": {
+			"type": "string",
+			"name": "Preset",
+			"description": "<cg>Quality</c> (default): almost no visual change.\n<cy>Balanced</c>: fewer particles, no glow, low detail.\n<cr>Max FPS</c>: also removes shaders and particles, and draws at 65% resolution.\n<cb>Custom</c>: uses the settings below.",
+			"default": "Quality",
+			"one-of": [
+				"Off",
+				"Quality",
+				"Balanced",
+				"Max FPS",
+				"Custom"
+			]
+		},
+		"show-fps": {
+			"type": "bool",
+			"name": "Show FPS",
+			"description": "Shows the average FPS and the slowest frame, updated twice per second.",
+			"default": true
+		},
+		"custom-title": {
+			"type": "title",
+			"name": "Custom preset only"
+		},
+		"resolution": {
+			"type": "int",
+			"name": "Resolution %",
+			"description": "Draws the level smaller, then stretches it to the screen. The biggest help for a slow GPU. 100 = normal.",
+			"default": 80,
+			"min": 40,
+			"max": 100
+		},
+		"particles": {
+			"type": "int",
+			"name": "Particles %",
+			"description": "How many particles are created. 100 = normal, 0 = none.",
+			"default": 50,
+			"min": 0,
+			"max": 100
+		},
+		"no-glow": {
+			"type": "bool",
+			"name": "Remove object glow",
+			"description": "Applies the next time you open a level.",
+			"default": true
+		},
+		"no-shaders": {
+			"type": "bool",
+			"name": "Remove shader effects",
+			"description": "Skips blur, glitch, shockwave and similar effects. Very heavy on tablets.",
+			"default": false
+		},
+		"low-detail": {
+			"type": "bool",
+			"name": "Force low detail",
+			"description": "Skips objects the creator marked as High Detail. Applies the next time you open a level.",
+			"default": true
+		}
+	}
+}
