@@ -1,0 +1,75 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "myriam.turbodash-extreme",
+	"name": "TurboDash Extreme",
+	"version": "v1.1.1-alpha.1",
+	"developer": "Myriam",
+	"description": "As much FPS as possible on Android 64-bit, on a separate guest save.",
+	"tags": [
+		"performance",
+		"utility"
+	],
+	"incompatibilities": {
+		"myriam.turbodash": {
+			"version": "*",
+			"breaking": true
+		}
+	},
+	"settings": {
+		"guest-save": {
+			"type": "bool",
+			"name": "Guest save",
+			"description": "Starts the game on a separate, empty save. Your real save is copied first and never opened. Turn this off and restart to go back to your real save.",
+			"default": true,
+			"requires-restart": true
+		},
+		"auto-quality": {
+			"type": "bool",
+			"name": "Automatic quality",
+			"description": "Looks normal while the tablet keeps up. In parts that are too slow it lowers the resolution first, then particles and shaders.",
+			"default": true
+		},
+		"min-resolution": {
+			"type": "int",
+			"name": "Lowest resolution %",
+			"description": "Automatic quality never goes below this.",
+			"default": 50,
+			"min": 30,
+			"max": 100
+		},
+		"gpu-objects": {
+			"type": "bool",
+			"name": "GPU objects",
+			"description": "Keeps decoration in GPU memory instead of letting the game handle it. Applies the next time you open a level.",
+			"default": true
+		},
+		"gpu-moving": {
+			"type": "bool",
+			"name": "GPU moving objects",
+			"description": "Also for objects that triggers move, fade or toggle. Turn this off if something stands still or is missing. Applies the next time you open a level.",
+			"default": true
+		},
+		"gpu-blocks": {
+			"type": "bool",
+			"name": "GPU blocks and spikes",
+			"description": "Also draws blocks and spikes from the GPU. Turn this off if collisions feel wrong. Applies the next time you open a level.",
+			"default": true
+		},
+		"low-detail": {
+			"type": "bool",
+			"name": "Low detail",
+			"description": "Uses the creator's low detail mode when the level has one. Applies the next time you open a level.",
+			"default": false
+		},
+		"counter": {
+			"type": "bool",
+			"name": "Show counter",
+			"description": "Shows your FPS and an estimate of the FPS this tablet could reach without its 60 cap.",
+			"default": true
+		}
+	},
+	"early-load": true
+}
